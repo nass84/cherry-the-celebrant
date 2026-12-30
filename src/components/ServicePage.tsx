@@ -1,3 +1,4 @@
+import { Link } from "wouter";
 import { PhotoGallery, type GalleryLayout } from "@/components/PhotoGallery";
 import { Button } from "@/components/ui/button";
 import { TornPaper } from "@/components/TornPaper";
@@ -127,7 +128,7 @@ export default function ServicePage({
                 asChild
                 data-testid="button-hero-consultation"
               >
-                <a href="/contact">Book a Consultation</a>
+                <Link href="/contact">Book a Consultation</Link>
               </Button>
             </div>
             
@@ -401,9 +402,9 @@ export default function ServicePage({
               ))}
             </div>
             <div className="text-center mt-8">
-              <a href="/prices" className="font-['Nunito',sans-serif] text-white underline underline-offset-4 hover:no-underline" data-testid="link-view-all-prices">
+              <Link href="/prices" className="font-['Nunito',sans-serif] text-white underline underline-offset-4 hover:no-underline" data-testid="link-view-all-prices">
                 View full pricing details
-              </a>
+              </Link>
             </div>
           </div>
         </section>
@@ -426,7 +427,7 @@ export default function ServicePage({
               asChild
               data-testid="button-contact"
             >
-              <a href="/contact">Book Your Free Consultation</a>
+              <Link href="/contact">Book Your Free Consultation</Link>
             </Button>
           </div>
           <img src={dividerDarkImage} alt="" className="w-full max-w-2xl mx-auto my-10" loading="lazy" decoding="async" />

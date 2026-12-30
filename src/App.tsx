@@ -1,4 +1,4 @@
-import { Switch, Route } from "wouter";
+import { Router as BaseRouter, Switch, Route } from "wouter";
 import { Toaster } from "@/components/ui/toaster";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -45,7 +45,7 @@ function Router() {
 
 function App() {
   return (
-    <>
+    <BaseRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
       <ScrollToTop />
       <div className="flex flex-col min-h-screen">
         <Header />
@@ -55,7 +55,7 @@ function App() {
         <Footer />
       </div>
       <Toaster />
-    </>
+    </BaseRouter>
   );
 }
 

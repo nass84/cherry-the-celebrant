@@ -9,7 +9,7 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
-import { useLocation } from "wouter";
+import { Link, useLocation } from "wouter";
 import { Heart, Sparkles, Baby, Mic2 } from "lucide-react";
 import weddingImageV3 from "@/assets/weddings.webp";
 import funeralImageV3 from "@/assets/funeral.webp";
@@ -234,7 +234,7 @@ export default function HomePage() {
                   asChild
                   data-testid="button-hero-consultation"
                 >
-                  <a href="/contact">Book a Consultation</a>
+                  <Link href="/contact">Book a Consultation</Link>
                 </Button>
                 <Button
                   size="lg"
@@ -267,7 +267,7 @@ export default function HomePage() {
                   asChild
                   data-testid="button-hero-consultation-desktop"
                 >
-                  <a href="/contact">Book a Consultation</a>
+                  <Link href="/contact">Book a Consultation</Link>
                 </Button>
                 <Button
                   size="lg"
@@ -372,7 +372,7 @@ export default function HomePage() {
                 asChild 
                 data-testid="button-about"
               >
-                <a href="/about">Learn More About My Approach</a>
+                <Link href="/about">Learn More About My Approach</Link>
               </Button>
             </div>
             {/* Desktop Image */}
@@ -406,7 +406,7 @@ export default function HomePage() {
               asChild
               data-testid="button-contact"
             >
-              <a href="/contact">Book Your Free Consultation</a>
+              <Link href="/contact">Book Your Free Consultation</Link>
             </Button>
           </div>
           <img src={dividerDarkImage} alt="" className="w-full max-w-2xl mx-auto my-10" loading="lazy" decoding="async" />
