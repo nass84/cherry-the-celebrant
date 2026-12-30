@@ -52,8 +52,8 @@ export default function CelebrationServicePage({
 
       <section className="py-20 bg-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="prose prose-lg max-w-none">
-            <p className="text-lg text-muted-foreground leading-relaxed">
+          <div className="prose max-w-none">
+            <p className="text-base text-muted-foreground leading-relaxed">
               {description}
             </p>
           </div>
@@ -135,7 +135,7 @@ export default function CelebrationServicePage({
           <h2 className="font-serif text-3xl font-light mb-6">
             Let's Discuss Your Ceremony
           </h2>
-          <p className="text-lg mb-8 opacity-90">
+          <p className="text-base mb-8 opacity-90">
             Every ceremony is unique. I'd love to hear about your vision and answer any questions you might have.
           </p>
           <Button

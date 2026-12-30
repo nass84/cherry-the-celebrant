@@ -159,7 +159,7 @@ export default function ServicePage({
                 {testimonials.map((testimonial, index) => (
                   <div key={index} className={`flex flex-col lg:flex-row gap-12 items-center ${index % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>
                     {testimonial.image && (
-                      <div className="lg:w-1/2">
+                      <div className="w-full max-w-md lg:w-2/5">
                         <img 
                           src={testimonial.image} 
                           alt={testimonial.author}
@@ -169,11 +169,11 @@ export default function ServicePage({
                         />
                       </div>
                     )}
-                    <div className="lg:w-1/2">
-                      <p className="font-['Nunito',sans-serif] text-lg italic mb-6 text-gray-700 dark:text-gray-300 leading-relaxed">
+                    <div className="lg:w-3/5">
+                      <p className="font-['Nunito',sans-serif] text-base italic mb-6 text-gray-700 dark:text-gray-300 leading-relaxed">
                         "{testimonial.quote}"
                       </p>
-                      <p className={`font-['Nunito',sans-serif] font-bold text-lg ${colors.accent}`}>
+                      <p className={`font-['Nunito',sans-serif] font-bold text-base ${colors.accent}`}>
                         — {testimonial.author}
                       </p>
                     </div>
@@ -248,7 +248,7 @@ export default function ServicePage({
                   <span className="font-['Instrument_Serif',serif] text-4xl text-black dark:text-white leading-none">
                     {index + 1}.
                   </span>
-                  <p className="font-serif text-lg text-gray-800 dark:text-gray-200 leading-relaxed pt-2">
+                  <p className="font-['Nunito',sans-serif] text-base text-gray-800 leading-relaxed pt-2">
                     {step}
                   </p>
                 </div>
@@ -263,7 +263,7 @@ export default function ServicePage({
                 <img src={dividerImage} alt="" className="w-full max-w-md mx-auto my-8 opacity-60" loading="lazy" decoding="async" />
                 <div className="flex items-start gap-3">
                   <Lightbulb className="h-8 w-8 text-black dark:text-white flex-shrink-0 mt-1" strokeWidth={1.5} />
-                  <p className="font-serif text-lg text-gray-800 dark:text-gray-200 leading-relaxed pt-2">
+                  <p className="font-['Nunito',sans-serif] text-base text-gray-800 leading-relaxed pt-2">
                     {processNote}
                   </p>
                 </div>
@@ -284,7 +284,7 @@ export default function ServicePage({
                "Why Choose a Professional MC?"}
             </h2>
             <div className="flex flex-col lg:flex-row gap-12 items-center">
-              <div className="flex-1 space-y-6 font-['Nunito',sans-serif] text-[14px] leading-relaxed">
+              <div className="flex-1 space-y-6 font-['Nunito',sans-serif] text-base leading-relaxed">
                 {whyChoose ? whyChoose : eventType === "wedding" ? (
                   <>
                     <p>
@@ -352,11 +352,11 @@ export default function ServicePage({
                   </>
                 )}
               </div>
-              <div className="flex-1 lg:max-w-md">
+              <div className="w-full max-w-md lg:flex-1 lg:self-stretch lg:relative lg:min-h-[26rem]">
                 <img 
                   src={celebrantImage} 
                   alt="Celebrant ceremony"
-                  className="w-full h-auto object-cover rounded-md"
+                  className="w-full h-auto object-cover rounded-md lg:absolute lg:inset-0 lg:h-full"
                   loading="lazy"
                   decoding="async"
                 />
@@ -405,7 +405,7 @@ export default function ServicePage({
                     </ul>
                   )}
                   {tier.note && (
-                    <p className="font-['Nunito',sans-serif] text-sm text-gray-500 dark:text-gray-400 mt-4 italic">{tier.note}</p>
+                    <p className="font-['Nunito',sans-serif] text-base text-gray-500 dark:text-gray-400 mt-4 italic">{tier.note}</p>
                   )}
                 </TornPaper>
               ))}
@@ -427,7 +427,7 @@ export default function ServicePage({
             <h2 className="font-['Instrument_Serif',serif] text-4xl mb-6">
               Ready to Start Planning?
             </h2>
-            <p className="text-lg mb-8 font-['Nunito',sans-serif]">
+            <p className="text-base mb-8 font-['Nunito',sans-serif]">
               Let's create a ceremony that captures your unique story.
             </p>
             <Button

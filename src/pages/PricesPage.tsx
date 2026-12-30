@@ -13,13 +13,13 @@ export default function PricesPage() {
             Prices
           </h1>
           
-          <p className="text-lg leading-relaxed font-['Nunito',sans-serif] text-center mb-8">
+          <p className="text-base leading-relaxed font-['Nunito',sans-serif] text-center mb-8">
             Hopefully, you'll agree that my prices are fair and transparent and in keeping things open, here's the price list.
           </p>
           
           <div className="my-12">
             <img src={dividerImage} alt="" className="w-full max-w-xs mx-auto mb-6 opacity-60" />
-            <p className="text-xl leading-relaxed font-['Nunito',sans-serif] text-center italic">
+            <p className="text-base leading-relaxed font-['Nunito',sans-serif] text-center italic">
               Not seeing what you're looking for?<br />
               I'm open to ideas, collaborations, and curveballs - let's talk.
             </p>
@@ -49,7 +49,7 @@ export default function PricesPage() {
               <TornPaper className="torn-paper-link p-6 text-center h-full" data-testid="link-price-mc">
                 <h3 className="font-['Instrument_Serif',serif] text-2xl text-[#AB0F25] mb-2">MC Services</h3>
                 <p className="font-['Nunito',sans-serif] text-xl font-bold">priced per event</p>
-                <p className="font-['Nunito',sans-serif] text-sm text-gray-600 dark:text-gray-400">or £50/hr if added to another event</p>
+                <p className="font-['Nunito',sans-serif] text-base text-gray-600 dark:text-gray-400">or £50/hr if added to another event</p>
               </TornPaper>
             </a>
           </div>
@@ -66,7 +66,7 @@ export default function PricesPage() {
                 Weddings
               </h3>
             </Link>
-            <p className="font-['Nunito',sans-serif] text-lg mb-8 leading-relaxed">
+            <p className="font-['Nunito',sans-serif] text-base mb-8 leading-relaxed">
               To make it easy (I hope), I've created 3 packages to choose from, with personalisation and rock 'n' roll added to all of them!
             </p>
             
@@ -134,7 +134,7 @@ export default function PricesPage() {
               </Link>
               <span className="font-['Nunito',sans-serif] text-2xl font-bold" data-testid="text-price-funerals">£230</span>
             </div>
-            <p className="font-['Nunito',sans-serif] text-xl italic text-gray-700 dark:text-gray-300 mb-6">
+            <p className="font-['Nunito',sans-serif] text-base italic text-gray-700 dark:text-gray-300 mb-6">
               A calm, compassionate ceremony that honours the life lived.
             </p>
             <p className="font-['Nunito',sans-serif] text-gray-600 dark:text-gray-400 italic">
@@ -153,7 +153,7 @@ export default function PricesPage() {
               </Link>
               <span className="font-['Nunito',sans-serif] text-2xl font-bold" data-testid="text-price-naming">£200</span>
             </div>
-            <p className="font-['Nunito',sans-serif] text-xl italic text-gray-700 dark:text-gray-300 mb-6">
+            <p className="font-['Nunito',sans-serif] text-base italic text-gray-700 dark:text-gray-300 mb-6">
               A joyful, meaningful way to welcome new life, family, or community.
             </p>
             <p className="font-['Nunito',sans-serif] text-gray-600 dark:text-gray-400 italic">
@@ -169,10 +169,10 @@ export default function PricesPage() {
                 Master of Ceremonies Services
               </h3>
             </Link>
-            <p className="font-['Nunito',sans-serif] text-lg mb-4 leading-relaxed">
+            <p className="font-['Nunito',sans-serif] text-base mb-4 leading-relaxed">
               A bespoke quote will be curated based on your needs, but as an example:
             </p>
-            <ul className="space-y-3 font-['Nunito',sans-serif] text-lg leading-relaxed">
+            <ul className="space-y-3 font-['Nunito',sans-serif] text-base leading-relaxed">
               <li>An awards night with an introduction written by me, followed by awards and other elements for four hours, would be <strong>£200</strong>, 20 miles from Birmingham.</li>
               <li>If added onto an event I'm already booked for, such as a wedding, I can MC the rest of the event (first dance, speeches, etc) for <strong>£50 per additional hour</strong>.</li>
             </ul>
@@ -201,7 +201,7 @@ export default function PricesPage() {
             <h2 className="font-['Instrument_Serif',serif] text-4xl mb-6">
               Ready to Get Started?
             </h2>
-            <p className="text-lg mb-8 font-['Nunito',sans-serif]">
+            <p className="text-base mb-8 font-['Nunito',sans-serif]">
               Let's chat about what you're planning.
             </p>
             <Button

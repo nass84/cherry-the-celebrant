@@ -24,7 +24,7 @@ export default function Hero({ image, title, subtitle, showCTA = true, height = 
         <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-light text-white mb-6 leading-tight" data-testid="text-hero-title">
           {title}
         </h1>
-        <p className="text-lg sm:text-xl text-white/90 mb-8 max-w-2xl mx-auto leading-relaxed" data-testid="text-hero-subtitle">
+        <p className="text-base text-white/90 mb-8 max-w-2xl mx-auto leading-relaxed" data-testid="text-hero-subtitle">
           {subtitle}
         </p>
         

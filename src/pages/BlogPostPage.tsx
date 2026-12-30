@@ -40,7 +40,7 @@ export default function BlogPostPage() {
           return (
             <div key={index} className="mb-6">
               <h3 className="font-['Instrument_Serif',serif] text-2xl text-[#AB0F25] mb-3">{header}</h3>
-              {rest && <p className="font-['Nunito',sans-serif] text-lg leading-relaxed text-gray-700 dark:text-gray-300">{rest}</p>}
+              {rest && <p className="font-['Nunito',sans-serif] text-base leading-relaxed text-gray-700 dark:text-gray-300">{rest}</p>}
             </div>
           );
         }
@@ -49,7 +49,7 @@ export default function BlogPostPage() {
         return <img key={index} src={dividerImage} alt="" className="w-full max-w-md mx-auto my-8 opacity-60" />;
       }
       return (
-        <p key={index} className="font-['Nunito',sans-serif] text-lg leading-relaxed text-gray-700 dark:text-gray-300 mb-6">
+        <p key={index} className="font-['Nunito',sans-serif] text-base leading-relaxed text-gray-700 dark:text-gray-300 mb-6">
           {para}
         </p>
       );
@@ -104,7 +104,7 @@ export default function BlogPostPage() {
               </div>
             )}
 
-            <div className="prose prose-lg max-w-none">
+            <div className="prose max-w-none">
               {renderContent(post.content)}
             </div>
 

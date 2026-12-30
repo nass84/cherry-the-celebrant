@@ -58,20 +58,20 @@ export default function Footer() {
           <div>
             <h3 className="font-serif text-2xl font-light text-white mb-6">Connect</h3>
             <div className="space-y-3 mb-6">
-              <p className="text-sm text-white/80 leading-relaxed">
+              <p className="text-base text-white/80 leading-relaxed">
                 I'm Cherry, a celebrant all about creative, unique and personal services that break the rules but come from the heart.
               </p>
-              <p className="text-sm text-white/80 leading-relaxed">
+              <p className="text-base text-white/80 leading-relaxed">
                 Let's celebrate love, loss and new lives with passion & personalisation, and a few tears of laughter or love along the way.
               </p>
-              <p className="text-sm text-white/90 leading-relaxed italic">
+              <p className="text-base text-white/90 leading-relaxed italic">
                 "Life is ours, we live it our way, All these words, I don't just say, And nothing else matters" - Metallica
               </p>
             </div>
             <div className="mb-4">
               <a 
                 href="mailto:cherrythecelebrant@gmail.com" 
-                className="text-white/80 hover:text-white transition-colors text-sm"
+                className="text-white/80 hover:text-white transition-colors text-base"
                 data-testid="link-email"
               >
                 cherrythecelebrant@gmail.com

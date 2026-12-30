@@ -49,7 +49,7 @@ export default function ContactPage() {
             <h1 className="font-['Abril_Fatface',serif] text-5xl lg:text-6xl mb-6">
               {headline}
             </h1>
-            <p className="text-lg font-['Courier_New',monospace] max-w-2xl mx-auto text-gray-700 dark:text-gray-300">
+            <p className="text-base font-['Courier_New',monospace] max-w-2xl mx-auto text-gray-700 dark:text-gray-300">
               Fill in the form below and I'll get back to you within 24 hours. Or email me directly at <a href="mailto:cherrythecelebrant@gmail.com" className="text-[#e23b4d] hover:underline" data-testid="link-contact-email">cherrythecelebrant@gmail.com</a>
             </p>
           </div>
@@ -134,7 +134,7 @@ export default function ContactPage() {
                 <h3 className="font-['Abril_Fatface',serif] text-xl mb-3">
                   Free Consultation
                 </h3>
-                <p className="font-['Courier_New',monospace] text-sm">
+                <p className="font-['Courier_New',monospace] text-base">
                   First chat is on me. No pressure, no obligation, just a conversation about what you're planning.
                 </p>
               </TornPaper>

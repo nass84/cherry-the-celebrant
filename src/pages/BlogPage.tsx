@@ -13,7 +13,7 @@ export default function BlogPage() {
             <h1 className="font-['MonteCarlo',cursive] text-5xl lg:text-6xl mb-6">
               Stories & Reflections
             </h1>
-            <p className="text-lg font-['Nunito',sans-serif] max-w-2xl mx-auto text-gray-700 dark:text-gray-300">
+            <p className="text-base font-['Nunito',sans-serif] max-w-2xl mx-auto text-gray-700 dark:text-gray-300">
               Thoughts on ceremonies, life transitions, and the moments that matter.
             </p>
           </div>

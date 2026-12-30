@@ -75,7 +75,7 @@ export default function NamingDialog({ open, onOpenChange }: NamingDialogProps) 
                   <h3 className="text-lg sm:text-2xl font-['Instrument_Serif',serif] text-black mb-1 sm:mb-2">
                     {title}
                   </h3>
-                  <p className="text-xs sm:text-sm font-['Nunito',sans-serif] text-gray-700">{text}</p>
+                  <p className="text-base font-['Nunito',sans-serif] text-gray-700">{text}</p>
                 </div>
               </TornPaper>
             ))}

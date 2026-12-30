@@ -26,7 +26,7 @@ export default function AboutPage() {
             <img 
               src={cherrySoloImage}
               alt="Cherry, an independent celebrant based in Birmingham"
-              className="w-full object-cover rounded-md"
+              className="w-full max-w-sm mx-auto object-cover rounded-md"
               loading="eager"
               decoding="async"
               data-testid="img-cherry-solo-mobile"
@@ -35,29 +35,29 @@ export default function AboutPage() {
           
           <div className="flex flex-col lg:flex-row gap-12 items-start lg:items-center mb-8">
             <div className="lg:w-2/3 space-y-6 lg:order-1">
-              <p className="text-lg leading-relaxed font-['Nunito',sans-serif]">
+              <p className="text-base leading-relaxed font-['Nunito',sans-serif]">
                 I'm Cherry, a celebrant who believes in crafting ceremonies that capture real emotion: the love, the tears, the spark of connection that makes your story unique.
               </p>
-              <p className="text-lg leading-relaxed font-['Nunito',sans-serif]">
+              <p className="text-base leading-relaxed font-['Nunito',sans-serif]">
                 I've trained with the Academy of Modern Celebrancy and taken inspiration from the many great stories I've been surrounded by.
               </p>
-              <p className="text-lg leading-relaxed font-['Nunito',sans-serif]">
+              <p className="text-base leading-relaxed font-['Nunito',sans-serif]">
                 In quite a short space of time, I had three big family losses and one wonderful wedding. After the unexpected death of my mother, I was determined to honour her unique style and add touches of humour and personalisation to the tribute I read out at her funeral.
               </p>
-              <p className="text-lg leading-relaxed font-['Nunito',sans-serif]">
+              <p className="text-base leading-relaxed font-['Nunito',sans-serif]">
                 Wearing a bright pink cardigan she'd knitted, I told stories that brought laughter, tears and plenty of smiles, and from then on I knew this was the job for me, and Mom would love it!
               </p>
-              <p className="text-lg leading-relaxed font-['Nunito',sans-serif]">
+              <p className="text-base leading-relaxed font-['Nunito',sans-serif]">
                 And when two close friends asked me to write the ceremony and then dress up for their "Sister Act" themed wedding, it was a privilege to be part of the madness!
               </p>
             </div>
             
             {/* Desktop Image */}
-            <div className="hidden lg:block lg:w-1/3 lg:order-2 self-stretch">
+            <div className="hidden lg:block lg:w-1/3 lg:order-2 self-stretch relative min-h-[28rem]">
               <img 
                 src={cherrySoloImage}
                 alt="Cherry, an independent celebrant based in Birmingham"
-                className="w-full h-full object-cover rounded-md"
+                className="absolute inset-0 w-full h-full object-cover rounded-md"
                 loading="eager"
                 decoding="async"
                 data-testid="img-cherry-solo"
@@ -66,10 +66,10 @@ export default function AboutPage() {
           </div>
           
           <div className="max-w-full space-y-6">
-            <p className="text-lg leading-relaxed font-['Nunito',sans-serif]">
+            <p className="text-base leading-relaxed font-['Nunito',sans-serif]">
               Let me incorporate all the things you love into your or your loved ones' service, favourite band lyrics, crazy traditions, colours, music, laughter or reflection.
             </p>
-            <p className="text-lg leading-relaxed font-['Nunito',sans-serif]">
+            <p className="text-base leading-relaxed font-['Nunito',sans-serif]">
               No copy & paste, no one-size-fits-all. Moments are to be celebrated in their own unique way, for sorrow, for joy, for a girl, for a boy, and all that's in between.
             </p>
           </div>
@@ -145,7 +145,7 @@ export default function AboutPage() {
             <h2 className="font-['Instrument_Serif',serif] text-4xl mb-6">
               Let's Talk
             </h2>
-            <p className="text-lg mb-8 font-['Nunito',sans-serif]">
+            <p className="text-base mb-8 font-['Nunito',sans-serif]">
               Tell me what you're planning. I'll help you make it unforgettable.
             </p>
             <Button

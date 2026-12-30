@@ -78,7 +78,7 @@ export default function FAQPage() {
           <h1 className="font-['MonteCarlo',cursive] text-5xl lg:text-6xl mb-6 text-center">
             Frequently Asked Questions
           </h1>
-          <p className="text-center font-['Nunito',sans-serif] text-lg text-gray-700 dark:text-gray-300 mb-12">
+          <p className="text-center font-['Nunito',sans-serif] text-base text-gray-700 dark:text-gray-300 mb-12">
             Everything you need to know about working with a celebrant
           </p>
           
@@ -105,7 +105,7 @@ export default function FAQPage() {
           <img src={dividerImage} alt="" className="w-full max-w-md mx-auto mt-12 mb-8 opacity-60" />
           
           <div className="text-center">
-            <p className="font-['Nunito',sans-serif] text-lg text-gray-700 dark:text-gray-300 mb-6">
+            <p className="font-['Nunito',sans-serif] text-base text-gray-700 dark:text-gray-300 mb-6">
               Still have questions? I'd love to hear from you.
             </p>
             <Button
@@ -127,7 +127,7 @@ export default function FAQPage() {
             <h2 className="font-['Instrument_Serif',serif] text-4xl mb-6">
               Ready to Start Planning?
             </h2>
-            <p className="text-lg mb-8 font-['Nunito',sans-serif]">
+            <p className="text-base mb-8 font-['Nunito',sans-serif]">
               Let's create a ceremony that's uniquely yours.
             </p>
             <Button

@@ -36,7 +36,7 @@ export default function GalleryPage() {
             <h1 className="font-serif text-5xl font-light text-foreground mb-6">
               Gallery
             </h1>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            <p className="text-base text-muted-foreground max-w-2xl mx-auto">
               Moments from ceremonies I've had the honor to create and conduct
             </p>
           </div>

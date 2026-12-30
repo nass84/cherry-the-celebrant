@@ -116,7 +116,7 @@ export default function HomePage() {
                   One For Sorrow,<br className="sm:hidden" /> Two For Joy
                 </h2>
                 <div className="space-y-4">
-                  <p className="text-sm lg:text-base font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed">I'm Cherry, an independent celebrant here to mark all of life's important moments.<br />
+                  <p className="text-base font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed">I'm Cherry, an independent celebrant here to mark all of life's important moments.<br />
                   For sorrow, for joy, for a girl, for a boy, and all that's in between!</p>
                 </div>
               </div>
@@ -129,17 +129,17 @@ export default function HomePage() {
                   One for Sorrow, Two for Joy
                 </h2>
                 <div className="space-y-2">
-                  <p className="text-sm font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed">
+                  <p className="text-base font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed">
                     I'm Cherry, an independent celebrant here to mark all of life's important moments.
                     For sorrow, for joy, for a girl, for a boy, and all that's in between!
                   </p>
-                  <p className="text-sm font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed">
+                  <p className="text-base font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed">
                     From weddings that break the rules and really show your style without the stuffiness to celebrations of life that take a standard funeral and make it all about the life & heart of the person we're saying goodbye to.
                   </p>
-                  <p className="text-sm font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed">
+                  <p className="text-base font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed">
                     For couples of all genders, all orientations, and all love stories in between, I'm here to tell your story, share what's important and leave out what isn't.
                   </p>
-                  <p className="text-sm font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed">
+                  <p className="text-base font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed">
                     The service we create together will be full of love, passion and, most of all, be truly from the heart.
                   </p>
                 </div>
@@ -188,13 +188,13 @@ export default function HomePage() {
                 })}
               </div>
               
-              <p className="text-sm font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed text-center mt-4 lg:hidden">
+              <p className="text-base font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed text-center mt-4 lg:hidden">
                 From weddings that break the rules and really show your style without the stuffiness to celebrations of life that take a standard funeral and make it all about the life & heart of the person we're saying goodbye to.
               </p>
-              <p className="text-sm font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed text-center mt-2 lg:hidden">
+              <p className="text-base font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed text-center mt-2 lg:hidden">
                 For couples of all genders, all orientations, and all love stories in between, I'm here to tell your story, share what's important and leave out what isn't.
               </p>
-              <p className="text-sm font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed text-center mt-2 lg:hidden">
+              <p className="text-base font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 leading-relaxed text-center mt-2 lg:hidden">
                 The service we create together will be full of love, passion and, most of all, be truly from the heart.
               </p>
             </div>
@@ -221,7 +221,7 @@ export default function HomePage() {
               <h1 className="font-['MonteCarlo',cursive] text-4xl sm:text-5xl text-black dark:text-white mb-6 leading-tight font-black" data-testid="text-hero-title">
                 One for Sorrow, Two for Joy
               </h1>
-              <p className="text-lg text-gray-700 dark:text-gray-300 mb-8 leading-relaxed font-['Nunito',sans-serif]" data-testid="text-hero-subtitle">
+              <p className="text-base text-gray-700 dark:text-gray-300 mb-8 leading-relaxed font-['Nunito',sans-serif]" data-testid="text-hero-subtitle">
                 I'm Cherry, an independent celebrant here to mark all of life's important moments. For sorrow, for joy, for a girl, for a boy, and all that's in between!<br /><br />
                 From weddings that break the rules and really show your style without the stuffiness to celebrations of life that take a standard funeral and make it all about the life & heart of the person we're saying goodbye to.<br /><br />
                 For couples of all genders, all orientations, and all love stories in between, I'm here to tell your story, share what's important and leave out what isn't.<br /><br />The service we create together will be full of love, passion and, most of all, be truly from the heart.
@@ -254,7 +254,7 @@ export default function HomePage() {
               <h1 className="font-['MonteCarlo',cursive] text-5xl lg:text-6xl text-black dark:text-white mb-6 leading-tight font-black" data-testid="text-hero-title-desktop">
                 One for Sorrow,<br />Two for Joy
               </h1>
-              <p className="text-xl text-gray-700 dark:text-gray-300 mb-8 leading-relaxed font-['Nunito',sans-serif]" data-testid="text-hero-subtitle-desktop">
+              <p className="text-base text-gray-700 dark:text-gray-300 mb-8 leading-relaxed font-['Nunito',sans-serif]" data-testid="text-hero-subtitle-desktop">
                 I'm Cherry, an independent celebrant here to mark all of life's important moments. For sorrow, for joy, for a girl, for a boy, and all that's in between!<br /><br />
                 From weddings that break the rules and really show your style without the stuffiness to celebrations of life that take a standard funeral and make it all about the life & heart of the person we're saying goodbye to.<br /><br />
                 For couples of all genders, all orientations, and all love stories in between, I'm here to tell your story, share what's important and leave out what isn't.<br /><br />The service we create together will be full of love, passion and, most of all, be truly from the heart.
@@ -325,7 +325,7 @@ export default function HomePage() {
                     <h3 className="text-2xl font-['Instrument_Serif',serif] text-black dark:text-white mb-2">
                       {option.title}
                     </h3>
-                    <p className="text-sm font-['Nunito',sans-serif] text-[#AB0F25] mb-3 italic">
+                    <p className="text-base font-['Nunito',sans-serif] text-[#AB0F25] mb-3 italic">
                       {option.subtitle}
                     </p>
                     <p className="text-gray-700 dark:text-gray-300 font-['Nunito',sans-serif]">
@@ -397,7 +397,7 @@ export default function HomePage() {
             <h2 className="font-['Instrument_Serif',serif] text-4xl mb-6">
               Ready to Create Your Ceremony?
             </h2>
-            <p className="text-lg mb-8 font-['Nunito',sans-serif]">
+            <p className="text-base mb-8 font-['Nunito',sans-serif]">
               Let's start a conversation about your vision. I'd love to hear your story.
             </p>
             <Button
