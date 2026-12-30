@@ -1,3 +1,4 @@
+import { TornPaper } from "@/components/TornPaper";
 import dividerImage from "@/assets/divider-light.webp";
 import { useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
@@ -58,7 +59,7 @@ export default function ContactPage() {
             <img src={dividerImage} alt="" className="w-full max-w-xs mx-auto mt-8 opacity-60" />
           </div>
 
-          <div className="notebook-page p-8 pt-14">
+          <TornPaper className="p-8">
             <form onSubmit={onSubmit} className="space-y-6">
               <div>
                 <Label htmlFor="name" className="font-['Nunito',sans-serif] font-bold">Your Name *</Label>
@@ -128,7 +129,7 @@ export default function ContactPage() {
                 {sending ? "Sending..." : "Send Message"}
               </Button>
             </form>
-          </div>
+          </TornPaper>
         </div>
       </section>
     </div>

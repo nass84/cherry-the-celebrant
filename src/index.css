@@ -396,29 +396,6 @@
   }
 }
 
-/* A page ripped out of a spiral notebook. The mask is one strip of torn holes,
-   repeated across the top, with solid paper below it. */
-@layer components {
-  .notebook-page {
-    --holes: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 32' preserveAspectRatio='none' width='128' height='32'%3E%3Cpath d='M0 32V4L7 5L10 4L14 6L13 13.8A6 6 0 1 0 19 13.8L19 4L22 2L25 5L28 3L31 6L39 2L42 1L45 3L45 13.8A6 6 0 1 0 51 13.8L50 7L54 5L57 3L60 6L63 2L71 6L74 5L78 7L77 13.8A6 6 0 1 0 83 13.8L83 3L86 1L89 2L92 4L95 1L103 4L106 3L109 5L109 13.8A6 6 0 1 0 115 13.8L114 6L118 4L121 6L124 3L127 5L128 4V32Z'/%3E%3C/svg%3E");
-    --page: linear-gradient(#000, #000);
-    position: relative;
-    isolation: isolate;
-    filter: drop-shadow(0 3px 5px rgb(0 0 0 / 0.16));
-  }
-
-  .notebook-page::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background: #fff;
-    border-radius: 0 0 1rem 1rem;
-    -webkit-mask: var(--holes) top / 128px 32px round no-repeat, var(--page) 0 31px / 100% calc(100% - 31px) no-repeat;
-    mask: var(--holes) top / 128px 32px round no-repeat, var(--page) 0 31px / 100% calc(100% - 31px) no-repeat;
-  }
-}
-
 /* Tilted torn notes. The shadow sits on the outer element because clip-path
    would cut it off on the paper itself. */
 @layer components {
