@@ -47,7 +47,7 @@ export default function ContactPage() {
             <h1 className="font-['MonteCarlo',cursive] text-5xl lg:text-6xl text-[#AB0F25] mb-6">
               Free Consultation
             </h1>
-            <div className="font-['Nunito',sans-serif] text-base text-gray-700 max-w-xl mx-auto space-y-4">
+            <div className="font-['Nunito',sans-serif] text-base text-gray-700 space-y-4">
               <p className="text-balance">
                 First chat is on me. No pressure, no obligation, just a conversation about what you're planning.
               </p>
