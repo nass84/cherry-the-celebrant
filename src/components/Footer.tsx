@@ -1,17 +1,8 @@
 import { useState } from "react";
-import { Link, useLocation } from "wouter";
+import { Link } from "wouter";
 import { SiInstagram, SiFacebook, SiTiktok } from "react-icons/si";
-import {
-  Dialog,
-  DialogContent,
-  DialogDescription,
-  DialogHeader,
-  DialogTitle,
-} from "@/components/ui/dialog";
-import { Card } from "@/components/ui/card";
+import NamingDialog from "@/components/NamingDialog";
 import { Button } from "@/components/ui/button";
-import namingAdultImage from "@/assets/naming.webp";
-import namingChildImage from "@/assets/child-naming.webp";
 import celebrantGuildLogo from "@/assets/associate-member-2026-black-border.webp";
 import amcBadge from "@/assets/amc-badge-wedding-pink-circle.webp";
 import amcFuneralBadge from "@/assets/amc-funeral-badge.webp";
@@ -19,99 +10,11 @@ import amcFuneralBadge from "@/assets/amc-funeral-badge.webp";
 export default function Footer() {
   const currentYear = new Date().getFullYear();
   const [showNamingDialog, setShowNamingDialog] = useState(false);
-  const [, setLocation] = useLocation();
-
-  const handleNamingSelection = (namingType: "adult" | "child") => {
-    setShowNamingDialog(false);
-    setLocation(`/services/naming-ceremonies/${namingType}`);
-    window.scrollTo(0, 0);
-  };
 
   return (
     <>
       {/* Naming Ceremony Selection Dialog */}
-      <Dialog open={showNamingDialog} onOpenChange={setShowNamingDialog}>
-        <DialogContent 
-          className="max-w-2xl max-h-[calc(100dvh-2rem)] overflow-y-auto bg-[#f5f1e8] dark:bg-gray-800 border-2 border-black dark:border-white"
-          style={{ WebkitOverflowScrolling: 'touch' }}
-          data-testid="modal-naming-selection"
-        >
-          <DialogHeader>
-            <DialogTitle className="font-['Instrument_Serif',serif] text-3xl text-center text-black dark:text-white mb-3">
-              Naming Ceremony
-            </DialogTitle>
-            <DialogDescription className="text-center font-['Nunito',sans-serif] text-black dark:text-gray-200 mt-2 text-base">
-              Is this ceremony for an adult or a child?
-            </DialogDescription>
-          </DialogHeader>
-          
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-6 mt-4">
-            <Card
-              role="button"
-              tabIndex={0}
-              className="overflow-hidden hover-elevate active-elevate-2 cursor-pointer transition-all bg-white dark:bg-gray-700 border-2 border-black dark:border-white p-0 touch-manipulation"
-              onClick={() => handleNamingSelection("child")}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter' || e.key === ' ') {
-                  e.preventDefault();
-                  handleNamingSelection("child");
-                }
-              }}
-              data-testid="card-naming-child"
-            >
-              <div className="h-36 sm:h-48 overflow-hidden bg-white dark:bg-gray-700 flex items-center justify-center">
-                <img
-                  src={namingChildImage}
-                  alt="Child Naming Ceremony"
-                  className="max-w-full max-h-full object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div className="p-3 sm:p-6 text-center">
-                <h3 className="text-lg sm:text-2xl font-['Instrument_Serif',serif] text-black dark:text-white mb-1 sm:mb-2">
-                  Child
-                </h3>
-                <p className="text-xs sm:text-sm font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300">
-                  Welcome a new life into the world
-                </p>
-              </div>
-            </Card>
-            
-            <Card
-              role="button"
-              tabIndex={0}
-              className="overflow-hidden hover-elevate active-elevate-2 cursor-pointer transition-all bg-white dark:bg-gray-700 border-2 border-black dark:border-white p-0 touch-manipulation"
-              onClick={() => handleNamingSelection("adult")}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter' || e.key === ' ') {
-                  e.preventDefault();
-                  handleNamingSelection("adult");
-                }
-              }}
-              data-testid="card-naming-adult"
-            >
-              <div className="h-36 sm:h-48 overflow-hidden bg-white dark:bg-gray-700 flex items-center justify-center">
-                <img
-                  src={namingAdultImage}
-                  alt="Adult Naming Ceremony"
-                  className="max-w-full max-h-full object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div className="p-3 sm:p-6 text-center">
-                <h3 className="text-lg sm:text-2xl font-['Instrument_Serif',serif] text-black dark:text-white mb-1 sm:mb-2">
-                  Adult
-                </h3>
-                <p className="text-xs sm:text-sm font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300">
-                  Mark a new beginning or significant transition
-                </p>
-              </div>
-            </Card>
-          </div>
-        </DialogContent>
-      </Dialog>
+      <NamingDialog open={showNamingDialog} onOpenChange={setShowNamingDialog} />
 
       <footer className="bg-[#AB0F25] border-t text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">

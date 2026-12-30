@@ -333,7 +333,70 @@
     margin: 40px 0;
   }
 }
-/* Torn paper notes. The shadow sits on the outer element because clip-path
+/* Torn paper boxes. The tear is measured in pixels so that it looks the same
+   on a one-line FAQ and a tall contact form. The paper is a layer behind the
+   content, so nothing inside is ever clipped. */
+@layer components {
+  .torn-paper,
+  .torn-photo {
+    --tear: polygon(0 5px, 6% 0, 14% 6px, 23% 1px, 33% 7px, 42% 2px, 53% 6px, 62% 0, 72% 5px, 83% 1px, 92% 7px, 100% 2px, calc(100% - 5px) 14%, 100% 29%, calc(100% - 6px) 46%, calc(100% - 1px) 63%, calc(100% - 5px) 81%, 100% calc(100% - 4px), 91% 100%, 81% calc(100% - 6px), 70% calc(100% - 1px), 59% calc(100% - 7px), 48% 100%, 37% calc(100% - 5px), 26% calc(100% - 1px), 15% calc(100% - 7px), 7% calc(100% - 1px), 0 calc(100% - 5px), 5px 82%, 0 65%, 6px 47%, 1px 30%, 5px 15%);
+  }
+
+  .torn-paper {
+    --paper: #fff;
+    position: relative;
+    isolation: isolate;
+    filter: drop-shadow(0 4px 7px rgb(0 0 0 / 0.22));
+  }
+
+  .torn-paper::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--paper);
+    clip-path: var(--tear);
+  }
+
+  .torn-photo {
+    clip-path: var(--tear);
+  }
+
+  .torn-paper-link {
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: translate 0.2s ease-out;
+  }
+
+  .torn-paper-link:hover {
+    translate: 0 -4px;
+  }
+
+  .torn-paper-link:focus-visible {
+    outline: 3px solid #ab0f25;
+    outline-offset: 3px;
+  }
+
+  @media (min-width: 768px) {
+    .torn-tilt > :nth-child(4n + 1),
+    .torn-tilt > :nth-child(4n) {
+      transform: rotate(-0.8deg);
+    }
+
+    .torn-tilt > :nth-child(4n + 2),
+    .torn-tilt > :nth-child(4n + 3) {
+      transform: rotate(0.7deg);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .torn-paper-link {
+      transition: none;
+    }
+  }
+}
+
+/* Tilted torn notes. The shadow sits on the outer element because clip-path
    would cut it off on the paper itself. */
 @layer components {
   .torn-note {

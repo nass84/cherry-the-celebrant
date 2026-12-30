@@ -1,4 +1,4 @@
-import { Card } from "@/components/ui/card";
+import { TornPaper } from "@/components/TornPaper";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import cherrySoloImage from "@/assets/cherry-solo-black-dress.webp";
@@ -102,7 +102,7 @@ export default function AboutPage() {
             The Basics
           </h2>
           <div className="space-y-6">
-            <Card className="p-8 bg-white dark:bg-gray-800 border-2 border-black dark:border-white">
+            <TornPaper className="p-8">
               <h3 className="font-['Instrument_Serif',serif] text-2xl mb-4 text-black dark:text-white">
                 What I Do
               </h3>
@@ -112,9 +112,9 @@ export default function AboutPage() {
                 <li>• Naming ceremonies and baby welcomes</li>
                 <li>• MC services for events and celebrations</li>
               </ul>
-            </Card>
+            </TornPaper>
 
-            <Card className="p-8 bg-white dark:bg-gray-800 border-2 border-black dark:border-white">
+            <TornPaper className="p-8">
               <h3 className="font-['Instrument_Serif',serif] text-2xl mb-4 text-black dark:text-white">
                 Where I Work
               </h3>
@@ -124,16 +124,16 @@ export default function AboutPage() {
               <p className="font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300 mt-3">
                 Zoom/Teams/phone consultations available for planning, no matter where you are.
               </p>
-            </Card>
+            </TornPaper>
 
-            <Card className="p-8 bg-white dark:bg-gray-800 border-2 border-black dark:border-white">
+            <TornPaper className="p-8">
               <h3 className="font-['Instrument_Serif',serif] text-2xl mb-4 text-black dark:text-white">
                 My Promise
               </h3>
               <p className="font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300">
                 I'll listen to your story, craft your ceremony with care, and deliver it with heart. No scripts recycled from last week's ceremony. This is yours.
               </p>
-            </Card>
+            </TornPaper>
           </div>
         </div>
       </section>

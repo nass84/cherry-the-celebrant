@@ -89,7 +89,7 @@ export default function FAQPage() {
               <AccordionItem 
                 key={index} 
                 value={`item-${index}`}
-                className="bg-white dark:bg-gray-800 border-2 border-black dark:border-white px-6 rounded-md"
+                className="torn-paper border-b-0 px-6"
                 data-testid={`accordion-faq-${index}`}
               >
                 <AccordionTrigger className="font-['Instrument_Serif',serif] text-lg text-left py-4 hover:no-underline" data-testid={`button-faq-${index}`}>

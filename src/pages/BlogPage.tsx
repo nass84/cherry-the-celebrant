@@ -1,4 +1,4 @@
-import { Card } from "@/components/ui/card";
+import { TornPaper } from "@/components/TornPaper";
 import { Button } from "@/components/ui/button";
 import { Calendar } from "lucide-react";
 import { Link } from "wouter";
@@ -22,8 +22,8 @@ export default function BlogPage() {
             <div className="space-y-8">
               {blogPosts.map((post) => (
                 <Link key={post.slug} href={`/blog/${post.slug}`}>
-                  <Card 
-                    className="p-8 bg-white dark:bg-gray-800 border-2 border-black dark:border-white hover:border-[#AB0F25] transition-all cursor-pointer"
+                  <TornPaper 
+                    className="torn-paper-link p-8"
                     data-testid={`card-blog-post-${post.slug}`}
                   >
                     <div className="flex flex-col gap-4">
@@ -59,17 +59,17 @@ export default function BlogPage() {
                         </Button>
                       </div>
                     </div>
-                  </Card>
+                  </TornPaper>
                 </Link>
               ))}
             </div>
           ) : (
             <div className="text-center">
-              <Card className="p-12 bg-white dark:bg-gray-800 border-2 border-black dark:border-white">
+              <TornPaper className="p-12">
                 <p className="font-['Nunito',sans-serif] text-gray-600 dark:text-gray-400">
                   No blog posts yet. Check back soon for stories and reflections.
                 </p>
-              </Card>
+              </TornPaper>
             </div>
           )}
         </div>

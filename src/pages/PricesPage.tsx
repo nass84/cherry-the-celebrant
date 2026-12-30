@@ -1,4 +1,4 @@
-import { Card } from "@/components/ui/card";
+import { TornPaper } from "@/components/TornPaper";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import dividerImage from "@/assets/divider-light.webp";
@@ -26,31 +26,31 @@ export default function PricesPage() {
             <img src={dividerImage} alt="" className="w-full max-w-xs mx-auto mt-6 opacity-60" />
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+          <div className="torn-tilt grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
             <a href="#weddings">
-              <Card className="hover-elevate p-6 bg-white dark:bg-gray-800 border-2 border-black dark:border-white hover:border-[#AB0F25] cursor-pointer text-center h-full transition-colors" data-testid="link-price-weddings">
+              <TornPaper className="torn-paper-link p-6 text-center h-full" data-testid="link-price-weddings">
                 <h3 className="font-['Instrument_Serif',serif] text-2xl text-[#AB0F25] mb-2">Weddings</h3>
                 <p className="font-['Nunito',sans-serif] text-xl font-bold">from £495</p>
-              </Card>
+              </TornPaper>
             </a>
             <a href="#funerals">
-              <Card className="hover-elevate p-6 bg-white dark:bg-gray-800 border-2 border-black dark:border-white hover:border-[#AB0F25] cursor-pointer text-center h-full transition-colors" data-testid="link-price-funerals">
+              <TornPaper className="torn-paper-link p-6 text-center h-full" data-testid="link-price-funerals">
                 <h3 className="font-['Instrument_Serif',serif] text-2xl text-[#AB0F25] mb-2">Funerals / Celebrations of Life</h3>
                 <p className="font-['Nunito',sans-serif] text-xl font-bold">£230</p>
-              </Card>
+              </TornPaper>
             </a>
             <a href="#naming">
-              <Card className="hover-elevate p-6 bg-white dark:bg-gray-800 border-2 border-black dark:border-white hover:border-[#AB0F25] cursor-pointer text-center h-full transition-colors" data-testid="link-price-naming">
+              <TornPaper className="torn-paper-link p-6 text-center h-full" data-testid="link-price-naming">
                 <h3 className="font-['Instrument_Serif',serif] text-2xl text-[#AB0F25] mb-2">Naming Ceremonies</h3>
                 <p className="font-['Nunito',sans-serif] text-xl font-bold">£200</p>
-              </Card>
+              </TornPaper>
             </a>
             <a href="#mc">
-              <Card className="hover-elevate p-6 bg-white dark:bg-gray-800 border-2 border-black dark:border-white hover:border-[#AB0F25] cursor-pointer text-center h-full transition-colors" data-testid="link-price-mc">
+              <TornPaper className="torn-paper-link p-6 text-center h-full" data-testid="link-price-mc">
                 <h3 className="font-['Instrument_Serif',serif] text-2xl text-[#AB0F25] mb-2">MC Services</h3>
                 <p className="font-['Nunito',sans-serif] text-xl font-bold">priced per event</p>
                 <p className="font-['Nunito',sans-serif] text-sm text-gray-600 dark:text-gray-400">or £50/hr if added to another event</p>
-              </Card>
+              </TornPaper>
             </a>
           </div>
 
@@ -70,7 +70,7 @@ export default function PricesPage() {
               To make it easy (I hope), I've created 3 packages to choose from, with personalisation and rock 'n' roll added to all of them!
             </p>
             
-            <div className="mb-8 p-6 bg-[#faf8f3] dark:bg-gray-800/50 border-l-4 border-[#AB0F25]">
+            <TornPaper className="mb-6 p-6">
               <h4 className="font-['Instrument_Serif',serif] text-xl mb-4">Every wedding package includes:</h4>
               <ul className="space-y-2 font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300">
                 <li>Initial chat to get to know you</li>
@@ -79,10 +79,10 @@ export default function PricesPage() {
                 <li>Ceremony delivered on the day</li>
                 <li>Travel within X miles (package dependent)</li>
               </ul>
-            </div>
+            </TornPaper>
             
             <div className="space-y-6">
-              <Card className="p-6 bg-white dark:bg-gray-800 border-2 border-black dark:border-white" data-testid="card-price-set-list">
+              <TornPaper className="p-6" data-testid="card-price-set-list">
                 <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-4 mb-4">
                   <h4 className="font-['Instrument_Serif',serif] text-2xl">The Set List</h4>
                   <span className="font-['Nunito',sans-serif] text-2xl font-bold text-[#AB0F25]" data-testid="text-price-set-list">£495</span>
@@ -93,9 +93,9 @@ export default function PricesPage() {
                   <li>Guidance on vows, readings, and structure</li>
                   <li>Travel within 20 miles</li>
                 </ul>
-              </Card>
+              </TornPaper>
 
-              <Card className="p-6 bg-white dark:bg-gray-800 border-2 border-black dark:border-white" data-testid="card-price-wild-night">
+              <TornPaper className="p-6" data-testid="card-price-wild-night">
                 <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-4 mb-4">
                   <h4 className="font-['Instrument_Serif',serif] text-2xl">One Wild Night</h4>
                   <span className="font-['Nunito',sans-serif] text-2xl font-bold text-[#AB0F25]" data-testid="text-price-wild-night">£695</span>
@@ -107,9 +107,9 @@ export default function PricesPage() {
                   <li>Keepsake copy of your ceremony script</li>
                   <li>Travel up to 40 miles</li>
                 </ul>
-              </Card>
+              </TornPaper>
 
-              <Card className="p-6 bg-white dark:bg-gray-800 border-2 border-black dark:border-white" data-testid="card-price-stadium-tour">
+              <TornPaper className="p-6" data-testid="card-price-stadium-tour">
                 <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-4 mb-4">
                   <h4 className="font-['Instrument_Serif',serif] text-2xl">The Stadium Tour</h4>
                   <span className="font-['Nunito',sans-serif] text-2xl font-bold text-[#AB0F25]" data-testid="text-price-stadium-tour">£795</span>
@@ -119,7 +119,7 @@ export default function PricesPage() {
                   <li>Symbolic rituals (handfasting, unity candle, etc.)</li>
                   <li>Travel within 65 miles</li>
                 </ul>
-              </Card>
+              </TornPaper>
             </div>
           </div>
 

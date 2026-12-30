@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
+import { TornPaper } from "@/components/TornPaper";
 import { ReactNode } from "react";
 import { Lightbulb } from "lucide-react";
 import celebrantImage from "@/assets/cherry-portrait.webp";
@@ -147,9 +147,9 @@ export default function ServicePage({
 
       {/* Testimonials Section - Hidden for naming ceremonies */}
       {eventType !== "naming" && (
-        <section className="py-16 bg-white dark:bg-gray-800">
+        <section className={`py-16 ${testimonials.length > 2 ? "bg-[#AB0F25] text-white" : "bg-white text-black"}`}>
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="font-['Instrument_Serif',serif] text-4xl text-center mb-12 text-black dark:text-white">
+            <h2 className="font-['Instrument_Serif',serif] text-4xl text-center mb-12">
               What People Say
             </h2>
             
@@ -182,9 +182,9 @@ export default function ServicePage({
               </div>
             ) : (
               // 3+ testimonials: card grid layout
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="torn-tilt grid grid-cols-1 md:grid-cols-2 gap-6">
                 {testimonials.map((testimonial, index) => (
-                  <Card key={index} className="p-6 bg-white dark:bg-gray-800 border-2 border-black dark:border-white">
+                  <TornPaper key={index} className="p-6 [--paper:#f5f1e8]">
                     {testimonial.image && (
                       <div className="mb-4">
                         <img 
@@ -199,10 +199,10 @@ export default function ServicePage({
                     <p className="font-['Nunito',sans-serif] italic mb-4 text-gray-700 dark:text-gray-300">
                       "{testimonial.quote}"
                     </p>
-                    <p className={`font-['Nunito',sans-serif] font-bold ${colors.accent}`}>
+                    <p className={`font-['Nunito',sans-serif] font-bold text-[#AB0F25]`}>
                       — {testimonial.author}
                     </p>
-                  </Card>
+                  </TornPaper>
                 ))}
               </div>
             )}
@@ -368,14 +368,14 @@ export default function ServicePage({
 
       {/* Pricing Section */}
       {pricing && pricing.length > 0 && (
-        <section className="py-16 bg-white dark:bg-gray-800">
+        <section className="py-16 bg-[#AB0F25]">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="font-['Instrument_Serif',serif] text-4xl text-center mb-12 text-black dark:text-white">
+            <h2 className="font-['Instrument_Serif',serif] text-4xl text-center mb-12 text-white">
               Pricing
             </h2>
             
             {eventType === "wedding" && (
-              <div className="mb-8 p-6 bg-[#faf8f3] dark:bg-gray-800/50 border-l-4 border-[#AB0F25]">
+              <TornPaper className="mb-6 p-6 [--paper:#f5f1e8]">
                 <h4 className="font-['Instrument_Serif',serif] text-xl mb-4 text-black dark:text-white">Every wedding package includes:</h4>
                 <ul className="space-y-2 font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300">
                   <li>Initial chat to get to know you</li>
@@ -384,12 +384,12 @@ export default function ServicePage({
                   <li>Ceremony delivered on the day</li>
                   <li>Travel within X miles (package dependent)</li>
                 </ul>
-              </div>
+              </TornPaper>
             )}
             
             <div className="space-y-6">
               {pricing.map((tier, index) => (
-                <Card key={index} className="p-6 bg-[#f5f1e8] dark:bg-gray-700 border-2 border-black dark:border-white" data-testid={`card-service-price-${index}`}>
+                <TornPaper key={index} className="p-6 [--paper:#f5f1e8]" data-testid={`card-service-price-${index}`}>
                   <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-4 mb-4">
                     <h3 className="font-['Instrument_Serif',serif] text-2xl text-black dark:text-white">{tier.title}</h3>
                     <span className="font-['Nunito',sans-serif] text-2xl font-bold text-[#AB0F25]" data-testid={`text-service-price-${index}`}>{tier.price}</span>
@@ -407,11 +407,11 @@ export default function ServicePage({
                   {tier.note && (
                     <p className="font-['Nunito',sans-serif] text-sm text-gray-500 dark:text-gray-400 mt-4 italic">{tier.note}</p>
                   )}
-                </Card>
+                </TornPaper>
               ))}
             </div>
             <div className="text-center mt-8">
-              <a href="/prices" className="font-['Nunito',sans-serif] text-[#AB0F25] hover:underline" data-testid="link-view-all-prices">
+              <a href="/prices" className="font-['Nunito',sans-serif] text-white underline underline-offset-4 hover:no-underline" data-testid="link-view-all-prices">
                 View full pricing details
               </a>
             </div>

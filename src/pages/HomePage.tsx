@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { Card } from "@/components/ui/card";
+import NamingDialog from "@/components/NamingDialog";
+import { TornPaper } from "@/components/TornPaper";
 import { Button } from "@/components/ui/button";
 import {
   Dialog,
@@ -15,8 +16,6 @@ import funeralImageV3 from "@/assets/funeral.webp";
 import namingImageV3 from "@/assets/naming.webp";
 import mcImageV3 from "@/assets/mc.webp";
 import cherryHeroImage from "@/assets/cherry-portrait.webp";
-import namingAdultImage from "@/assets/naming.webp";
-import namingChildImage from "@/assets/child-naming.webp";
 import magpieHeroImage from "@/assets/home-page.webp";
 import dividerDarkImage from "@/assets/divider-dark.webp";
 
@@ -33,12 +32,6 @@ export default function HomePage() {
     }
     setShowWelcomeModal(false);
     setLocation(path);
-    window.scrollTo(0, 0);
-  };
-
-  const handleNamingSelection = (namingType: "adult" | "child") => {
-    setShowNamingDialog(false);
-    setLocation(`/services/naming-ceremonies/${namingType}`);
     window.scrollTo(0, 0);
   };
 
@@ -162,11 +155,11 @@ export default function HomePage() {
               <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
                 {eventOptions.map((option) => {
                   return (
-                    <Card
+                    <TornPaper
                       key={option.type}
                       role="button"
                       tabIndex={0}
-                      className="overflow-hidden hover-elevate active-elevate-2 cursor-pointer transition-all bg-white dark:bg-gray-700 border-2 border-black dark:border-white touch-manipulation"
+                      className="torn-paper-link"
                       onClick={() => handleEventSelection(option.type, option.path)}
                       onKeyDown={(e) => {
                         if (e.key === 'Enter' || e.key === ' ') {
@@ -190,7 +183,7 @@ export default function HomePage() {
                           {option.title}
                         </h4>
                       </div>
-                    </Card>
+                    </TornPaper>
                   );
                 })}
               </div>
@@ -210,88 +203,7 @@ export default function HomePage() {
         </DialogContent>
       </Dialog>
       {/* Naming Ceremony Selection Dialog */}
-      <Dialog open={showNamingDialog} onOpenChange={setShowNamingDialog}>
-        <DialogContent 
-          className="max-w-2xl max-h-[calc(100dvh-2rem)] overflow-y-auto bg-[#f5f1e8] dark:bg-gray-800 border-2 border-black dark:border-white"
-          style={{ WebkitOverflowScrolling: 'touch' }}
-          data-testid="modal-naming-selection"
-        >
-          <DialogHeader>
-            <DialogTitle className="font-['Instrument_Serif',serif] text-3xl text-center text-black dark:text-white mb-3">
-              Naming Ceremony
-            </DialogTitle>
-            <DialogDescription className="text-center font-['Nunito',sans-serif] text-black dark:text-gray-200 mt-2 text-base">
-              Is this ceremony for an adult or a child?
-            </DialogDescription>
-          </DialogHeader>
-          
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-6 mt-4">
-            <Card
-              role="button"
-              tabIndex={0}
-              className="overflow-hidden hover-elevate active-elevate-2 cursor-pointer transition-all bg-white dark:bg-gray-700 border-2 border-black dark:border-white p-0 touch-manipulation"
-              onClick={() => handleNamingSelection("child")}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter' || e.key === ' ') {
-                  e.preventDefault();
-                  handleNamingSelection("child");
-                }
-              }}
-              data-testid="card-naming-child"
-            >
-              <div className="h-36 sm:h-48 overflow-hidden bg-white dark:bg-gray-700 flex items-center justify-center">
-                <img
-                  src={namingChildImage}
-                  alt="Child Naming Ceremony"
-                  className="max-w-full max-h-full object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div className="p-3 sm:p-6 text-center">
-                <h3 className="text-lg sm:text-2xl font-['Instrument_Serif',serif] text-black dark:text-white mb-1 sm:mb-2">
-                  Child
-                </h3>
-                <p className="text-xs sm:text-sm font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300">
-                  Welcome a new life into the world
-                </p>
-              </div>
-            </Card>
-            
-            <Card
-              role="button"
-              tabIndex={0}
-              className="overflow-hidden hover-elevate active-elevate-2 cursor-pointer transition-all bg-white dark:bg-gray-700 border-2 border-black dark:border-white p-0 touch-manipulation"
-              onClick={() => handleNamingSelection("adult")}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter' || e.key === ' ') {
-                  e.preventDefault();
-                  handleNamingSelection("adult");
-                }
-              }}
-              data-testid="card-naming-adult"
-            >
-              <div className="h-36 sm:h-48 overflow-hidden bg-white dark:bg-gray-700 flex items-center justify-center">
-                <img
-                  src={namingAdultImage}
-                  alt="Adult Naming Ceremony"
-                  className="max-w-full max-h-full object-contain"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div className="p-3 sm:p-6 text-center">
-                <h3 className="text-lg sm:text-2xl font-['Instrument_Serif',serif] text-black dark:text-white mb-1 sm:mb-2">
-                  Adult
-                </h3>
-                <p className="text-xs sm:text-sm font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300">
-                  Mark a new beginning or significant transition
-                </p>
-              </div>
-            </Card>
-          </div>
-        </DialogContent>
-      </Dialog>
+      <NamingDialog open={showNamingDialog} onOpenChange={setShowNamingDialog} />
       {/* Hero Section */}
       <section className="relative py-16 lg:py-24 bg-[#f5f1e8] dark:bg-gray-900">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -382,21 +294,21 @@ export default function HomePage() {
         </div>
       </section>
       {/* Services Section */}
-      <section id="services" className="py-16 bg-white dark:bg-gray-800">
+      <section id="services" className="py-16 pb-20 bg-[#AB0F25]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="font-['Instrument_Serif',serif] text-4xl text-center mb-4 text-black dark:text-white">
+          <h2 className="font-['Instrument_Serif',serif] text-4xl text-center mb-4 text-white">
             What are you planning?
           </h2>
-          <p className="text-center text-gray-600 dark:text-gray-400 font-['Nunito',sans-serif] mb-12">
+          <p className="text-center text-white/90 font-['Nunito',sans-serif] mb-12">
             Choose the ceremony that speaks to your heart
           </p>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="torn-tilt grid grid-cols-1 md:grid-cols-2 gap-6">
             {eventOptions.map((option) => {
               return (
-                <Card
+                <TornPaper
                   key={option.type}
-                  className="overflow-hidden hover-elevate active-elevate-2 cursor-pointer transition-all bg-white dark:bg-gray-800 border-2 border-black dark:border-white touch-manipulation"
+                  className="torn-paper-link pt-4 [--paper:#f5f1e8]"
                   onClick={() => handleEventSelection(option.type, option.path)}
                   data-testid={`card-event-${option.type}-main`}
                 >
@@ -413,14 +325,14 @@ export default function HomePage() {
                     <h3 className="text-2xl font-['Instrument_Serif',serif] text-black dark:text-white mb-2">
                       {option.title}
                     </h3>
-                    <p className="text-sm font-['Nunito',sans-serif] text-[#e23b4d] dark:text-[#ff6b7f] mb-3 italic">
+                    <p className="text-sm font-['Nunito',sans-serif] text-[#AB0F25] mb-3 italic">
                       {option.subtitle}
                     </p>
                     <p className="text-gray-700 dark:text-gray-300 font-['Nunito',sans-serif]">
                       {option.description}
                     </p>
                   </div>
-                </Card>
+                </TornPaper>
               );
             })}
           </div>

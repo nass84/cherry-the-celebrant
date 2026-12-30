@@ -1,5 +1,5 @@
 import { useRoute, Link } from "wouter";
-import { Card } from "@/components/ui/card";
+import { TornPaper } from "@/components/TornPaper";
 import { Button } from "@/components/ui/button";
 import { Calendar, ArrowLeft } from "lucide-react";
 import { blogPosts } from "@/data/blog";
@@ -14,7 +14,7 @@ export default function BlogPostPage() {
   if (!post) {
     return (
       <div className="min-h-screen bg-[#f5f1e8] dark:bg-gray-900 flex items-center justify-center">
-        <Card className="p-12 bg-white dark:bg-gray-800 border-2 border-black dark:border-white">
+        <TornPaper className="p-12">
           <p className="font-['Nunito',sans-serif] text-gray-600 dark:text-gray-400 mb-4">
             Post not found.
           </p>
@@ -24,7 +24,7 @@ export default function BlogPostPage() {
               Back to Blog
             </Button>
           </Link>
-        </Card>
+        </TornPaper>
       </div>
     );
   }
@@ -95,7 +95,7 @@ export default function BlogPostPage() {
                 <img 
                   src={hatDadImage} 
                   alt="Cherry with her Dad at her wedding" 
-                  className="w-full rounded-md border-2 border-black dark:border-white"
+                  className="w-full torn-photo"
                   data-testid="img-blog-hero"
                 />
                 <p className="font-['Nunito',sans-serif] text-sm text-gray-500 dark:text-gray-400 mt-2 italic text-center">
@@ -113,7 +113,7 @@ export default function BlogPostPage() {
                 <img 
                   src={matesImage} 
                   alt="Cherry with friends at her wedding" 
-                  className="w-full rounded-md border-2 border-black dark:border-white"
+                  className="w-full torn-photo"
                   data-testid="img-blog-friends"
                 />
                 <p className="font-['Nunito',sans-serif] text-sm text-gray-500 dark:text-gray-400 mt-2 italic text-center">
