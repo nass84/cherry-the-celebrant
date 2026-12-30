@@ -1,3 +1,4 @@
+import { TornPaper } from "@/components/TornPaper";
 import { useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -54,14 +55,14 @@ export default function ContactPage() {
           </div>
 
           <div className="space-y-8">
-            <div className="p-8 text-white rounded-2xl shadow-md bg-black">
+            <TornPaper className="p-8 text-white [--paper:#000]">
               <h2 className="font-['Abril_Fatface',serif] text-xl mb-3">
                 Free Consultation
               </h2>
               <p className="font-['Courier_New',monospace] text-base text-balance">
                 First chat is on me. No pressure, no obligation, just a conversation about what you're planning.
               </p>
-            </div>
+            </TornPaper>
 
             <div className="p-8 rounded-2xl shadow-md bg-white">
               <form onSubmit={onSubmit} className="space-y-6">
