@@ -1,3 +1,4 @@
+import { GetStarted } from "@/components/GetStarted";
 import { TornPaper } from "@/components/TornPaper";
 import { Button } from "@/components/ui/button";
 import { Calendar } from "lucide-react";
@@ -74,6 +75,8 @@ export default function BlogPage() {
           )}
         </div>
       </section>
+
+      <GetStarted />
     </div>
   );
 }

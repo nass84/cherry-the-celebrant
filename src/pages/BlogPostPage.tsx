@@ -1,3 +1,4 @@
+import { GetStarted } from "@/components/GetStarted";
 import { useRoute, Link } from "wouter";
 import { TornPaper } from "@/components/TornPaper";
 import { Button } from "@/components/ui/button";
@@ -134,6 +135,8 @@ export default function BlogPostPage() {
           </div>
         </div>
       </section>
+
+      <GetStarted />
     </div>
   );
 }
