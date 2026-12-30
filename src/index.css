@@ -396,6 +396,36 @@
   }
 }
 
+/* The footer is a cream page torn along the top, overlapping whatever is above
+   it. Pages without a dark section at the end are cream there too, so on those
+   a torn strip of red sits behind the edge to make it show. */
+@layer components {
+  .torn-footer {
+    position: relative;
+    isolation: isolate;
+    background: #f5f1e8;
+  }
+
+  .torn-footer::before {
+    content: "";
+    position: absolute;
+    inset: -14px 0 auto;
+    height: 15px;
+    background: #f5f1e8;
+    clip-path: polygon(0 9px, 4% 3px, 9% 12px, 15% 4px, 21% 13px, 27% 6px, 34% 14px, 40% 3px, 47% 11px, 53% 5px, 60% 14px, 66% 4px, 73% 12px, 79% 6px, 86% 13px, 92% 3px, 97% 11px, 100% 5px, 100% 100%, 0 100%);
+  }
+
+  main:not(:has(section.bg-black)) + .torn-footer::after {
+    content: "";
+    position: absolute;
+    inset: -44px 0 auto;
+    height: 44px;
+    z-index: -1;
+    background: #ab0f25;
+    clip-path: polygon(0 4px, 6% 11px, 12% 3px, 18% 9px, 25% 1px, 31% 10px, 38% 5px, 44% 13px, 51% 3px, 57% 10px, 63% 2px, 70% 9px, 77% 4px, 83% 12px, 90% 5px, 95% 11px, 100% 3px, 100% 100%, 0 100%);
+  }
+}
+
 /* Tilted torn notes. The shadow sits on the outer element because clip-path
    would cut it off on the paper itself. */
 @layer components {
