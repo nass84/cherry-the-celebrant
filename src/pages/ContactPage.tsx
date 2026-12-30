@@ -58,7 +58,7 @@ export default function ContactPage() {
             <img src={dividerImage} alt="" className="w-full max-w-xs mx-auto mt-8 opacity-60" />
           </div>
 
-          <div className="p-8 rounded-2xl shadow-md bg-white">
+          <div className="notebook-page p-8 pt-14">
             <form onSubmit={onSubmit} className="space-y-6">
               <div>
                 <Label htmlFor="name" className="font-['Nunito',sans-serif] font-bold">Your Name *</Label>
