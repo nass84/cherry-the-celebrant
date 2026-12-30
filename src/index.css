@@ -398,7 +398,7 @@
 
 /* The footer is a cream page torn along the top, overlapping whatever is above
    it. Pages without a dark section at the end are cream there too, so on those
-   a torn strip of red sits behind the edge to make it show. */
+   a torn strip of black sits behind the edge to make it show. */
 @layer components {
   .torn-footer {
     position: relative;
@@ -421,7 +421,7 @@
     inset: -44px 0 auto;
     height: 44px;
     z-index: -1;
-    background: #ab0f25;
+    background: #000;
     clip-path: polygon(0 4px, 6% 11px, 12% 3px, 18% 9px, 25% 1px, 31% 10px, 38% 5px, 44% 13px, 51% 3px, 57% 10px, 63% 2px, 70% 9px, 77% 4px, 83% 12px, 90% 5px, 95% 11px, 100% 3px, 100% 100%, 0 100%);
   }
 }
