@@ -53,90 +53,86 @@ export default function ContactPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            <div className="lg:col-span-2">
-              <div className="p-8 rounded-2xl shadow-md bg-white">
-                <form onSubmit={onSubmit} className="space-y-6">
-                  <div>
-                    <Label htmlFor="name" className="font-['Courier_New',monospace] font-bold">Your Name *</Label>
-                    <Input
-                      id="name"
-                      name="name"
-                      required
-                      className="mt-2 border-2 border-black dark:border-white font-['Courier_New',monospace]"
-                      data-testid="input-contact-name"
-                    />
-                  </div>
-
-                  <div>
-                    <Label htmlFor="email" className="font-['Courier_New',monospace] font-bold">Email *</Label>
-                    <Input
-                      id="email"
-                      type="email"
-                      name="email"
-                      required
-                      className="mt-2 border-2 border-black dark:border-white font-['Courier_New',monospace]"
-                      data-testid="input-contact-email"
-                    />
-                  </div>
-
-                  <div>
-                    <Label htmlFor="eventDate" className="font-['Courier_New',monospace] font-bold">Event Date (if known)</Label>
-                    <Input
-                      id="eventDate"
-                      type="date"
-                      name="eventDate"
-                      className="mt-2 border-2 border-black dark:border-white font-['Courier_New',monospace]"
-                      data-testid="input-contact-event-date"
-                    />
-                  </div>
-
-                  <div>
-                    <Label htmlFor="eventType" className="font-['Courier_New',monospace] font-bold">What are you planning?</Label>
-                    <Input
-                      id="eventType"
-                      placeholder="Wedding, Funeral, Naming, MC, etc."
-                      name="eventType"
-                      className="mt-2 border-2 border-black dark:border-white font-['Courier_New',monospace]"
-                      data-testid="input-contact-event-type"
-                    />
-                  </div>
-
-                  <div>
-                    <Label htmlFor="message" className="font-['Courier_New',monospace] font-bold">Tell me about it *</Label>
-                    <Textarea
-                      id="message"
-                      rows={6}
-                      placeholder="Share as much or as little as you'd like..."
-                      name="message"
-                      required
-                      className="mt-2 border-2 border-black dark:border-white font-['Courier_New',monospace]"
-                      data-testid="textarea-contact-message"
-                    />
-                  </div>
-
-                  <Button
-                    type="submit"
-                    size="lg"
-                    disabled={sending}
-                    className="w-full bg-[#AB0F25] hover:bg-[#8B0C1E] text-white border-0 rounded-full font-['Courier_New',monospace]"
-                    data-testid="button-contact-submit"
-                  >
-                    {sending ? "Sending..." : "Send Message"}
-                  </Button>
-                </form>
-              </div>
+          <div className="space-y-8">
+            <div className="p-8 text-white rounded-2xl shadow-md bg-black">
+              <h2 className="font-['Abril_Fatface',serif] text-xl mb-3">
+                Free Consultation
+              </h2>
+              <p className="font-['Courier_New',monospace] text-base text-balance">
+                First chat is on me. No pressure, no obligation, just a conversation about what you're planning.
+              </p>
             </div>
 
-            <div className="space-y-6">
-              <div className="p-6 text-white rounded-2xl shadow-md bg-black">
-                <h3 className="font-['Abril_Fatface',serif] text-xl mb-3">
-                  Free Consultation
-                </h3>
-                <p className="font-['Courier_New',monospace] text-base">
-                  First chat is on me. No pressure, no obligation, just a conversation about what you're planning.
-                </p>
-              </div>
+            <div className="p-8 rounded-2xl shadow-md bg-white">
+              <form onSubmit={onSubmit} className="space-y-6">
+                <div>
+                  <Label htmlFor="name" className="font-['Courier_New',monospace] font-bold">Your Name *</Label>
+                  <Input
+                    id="name"
+                    name="name"
+                    required
+                    className="mt-2 border-2 border-black dark:border-white font-['Courier_New',monospace]"
+                    data-testid="input-contact-name"
+                  />
+                </div>
+
+                <div>
+                  <Label htmlFor="email" className="font-['Courier_New',monospace] font-bold">Email *</Label>
+                  <Input
+                    id="email"
+                    type="email"
+                    name="email"
+                    required
+                    className="mt-2 border-2 border-black dark:border-white font-['Courier_New',monospace]"
+                    data-testid="input-contact-email"
+                  />
+                </div>
+
+                <div>
+                  <Label htmlFor="eventDate" className="font-['Courier_New',monospace] font-bold">Event Date (if known)</Label>
+                  <Input
+                    id="eventDate"
+                    type="date"
+                    name="eventDate"
+                    className="mt-2 border-2 border-black dark:border-white font-['Courier_New',monospace]"
+                    data-testid="input-contact-event-date"
+                  />
+                </div>
+
+                <div>
+                  <Label htmlFor="eventType" className="font-['Courier_New',monospace] font-bold">What are you planning?</Label>
+                  <Input
+                    id="eventType"
+                    placeholder="Wedding, Funeral, Naming, MC, etc."
+                    name="eventType"
+                    className="mt-2 border-2 border-black dark:border-white font-['Courier_New',monospace]"
+                    data-testid="input-contact-event-type"
+                  />
+                </div>
+
+                <div>
+                  <Label htmlFor="message" className="font-['Courier_New',monospace] font-bold">Tell me about it *</Label>
+                  <Textarea
+                    id="message"
+                    rows={6}
+                    placeholder="Share as much or as little as you'd like..."
+                    name="message"
+                    required
+                    className="mt-2 border-2 border-black dark:border-white font-['Courier_New',monospace]"
+                    data-testid="textarea-contact-message"
+                  />
+                </div>
+
+                <Button
+                  type="submit"
+                  size="lg"
+                  disabled={sending}
+                  className="w-full bg-[#AB0F25] hover:bg-[#8B0C1E] text-white border-0 rounded-full font-['Courier_New',monospace]"
+                  data-testid="button-contact-submit"
+                >
+                  {sending ? "Sending..." : "Send Message"}
+                </Button>
+              </form>
             </div>
           </div>
         </div>
