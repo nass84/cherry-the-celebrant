@@ -148,17 +148,17 @@ export default function ServicePage({
 
       {/* Testimonials Section - Hidden for naming ceremonies */}
       {eventType !== "naming" && (
-        <section className={`py-16 ${testimonials.length > 2 ? "bg-[#AB0F25] text-white" : "bg-white text-black"}`}>
+        <section className={`py-16 ${testimonials.length > 1 ? "bg-[#AB0F25] text-white" : "bg-white text-black"}`}>
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="font-['Instrument_Serif',serif] text-4xl text-center mb-12">
               What People Say
             </h2>
             
-            {testimonials.length <= 2 ? (
-              // 1-2 testimonials: full-width layout with image on left, text on right
+            {testimonials.length <= 1 ? (
+              // A single testimonial: image on left, text on right
               <div className="space-y-16">
                 {testimonials.map((testimonial, index) => (
-                  <div key={index} className={`flex flex-col lg:flex-row gap-12 items-center ${index % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}>
+                  <div key={index} className="flex flex-col lg:flex-row gap-12 items-center">
                     {testimonial.image && (
                       <div className="w-full max-w-md lg:w-2/5">
                         <img 
@@ -182,7 +182,7 @@ export default function ServicePage({
                 ))}
               </div>
             ) : (
-              // 3+ testimonials: one torn note per row, with the picture on alternate sides
+              // 2+ testimonials: one torn note per row, with the picture on alternate sides
               <div className="torn-tilt space-y-8">
                 {testimonials.map((testimonial, index) => (
                   <TornPaper key={index} className="p-6 md:p-8 [--paper:#f5f1e8]">
