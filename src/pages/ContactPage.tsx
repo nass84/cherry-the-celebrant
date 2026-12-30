@@ -1,5 +1,4 @@
 import { useState, type FormEvent } from "react";
-import { TornPaper } from "@/components/TornPaper";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -56,7 +55,7 @@ export default function ContactPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <div className="lg:col-span-2">
-              <TornPaper className="p-8">
+              <div className="p-8 rounded-2xl shadow-md bg-white">
                 <form onSubmit={onSubmit} className="space-y-6">
                   <div>
                     <Label htmlFor="name" className="font-['Courier_New',monospace] font-bold">Your Name *</Label>
@@ -126,18 +125,18 @@ export default function ContactPage() {
                     {sending ? "Sending..." : "Send Message"}
                   </Button>
                 </form>
-              </TornPaper>
+              </div>
             </div>
 
             <div className="space-y-6">
-              <TornPaper className="p-6 [--paper:#000] text-white">
+              <div className="p-6 text-white rounded-2xl shadow-md bg-black">
                 <h3 className="font-['Abril_Fatface',serif] text-xl mb-3">
                   Free Consultation
                 </h3>
                 <p className="font-['Courier_New',monospace] text-base">
                   First chat is on me. No pressure, no obligation, just a conversation about what you're planning.
                 </p>
-              </TornPaper>
+              </div>
             </div>
           </div>
         </div>
