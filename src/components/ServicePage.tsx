@@ -1,3 +1,4 @@
+import { GalleryPhoto } from "@/components/GalleryPhoto";
 import { Button } from "@/components/ui/button";
 import { TornPaper } from "@/components/TornPaper";
 import { ReactNode } from "react";
@@ -221,16 +222,12 @@ export default function ServicePage({
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               {gallery.map((img, index) => (
-                <div key={index} className="overflow-hidden rounded-md aspect-[3/4]">
-                  <img
-                    src={img}
-                    alt={`Wedding photo ${index + 1}`}
-                    className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
-                    loading="lazy"
-                    decoding="async"
-                    data-testid={`img-gallery-${index}`}
-                  />
-                </div>
+                <GalleryPhoto
+                  key={index}
+                  src={img}
+                  alt={`Wedding photo ${index + 1}`}
+                  data-testid={`img-gallery-${index}`}
+                />
               ))}
             </div>
           </div>
