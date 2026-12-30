@@ -181,27 +181,29 @@ export default function ServicePage({
                 ))}
               </div>
             ) : (
-              // 3+ testimonials: card grid layout
-              <div className="torn-tilt grid grid-cols-1 md:grid-cols-2 gap-6">
+              // 3+ testimonials: one torn note per row, with the picture on alternate sides
+              <div className="torn-tilt space-y-8">
                 {testimonials.map((testimonial, index) => (
-                  <TornPaper key={index} className="p-6 [--paper:#f5f1e8]">
-                    {testimonial.image && (
-                      <div className="mb-4">
-                        <img 
-                          src={testimonial.image} 
+                  <TornPaper key={index} className="p-6 md:p-8 [--paper:#f5f1e8]">
+                    <div className={`flex flex-col gap-6 md:gap-10 md:items-center ${index % 2 === 1 ? "md:flex-row-reverse" : "md:flex-row"}`}>
+                      {testimonial.image && (
+                        <img
+                          src={testimonial.image}
                           alt={testimonial.author}
-                          className="w-full h-48 object-cover rounded-md"
+                          className="w-full md:w-1/2 aspect-[3/2] object-cover rounded-md"
                           loading="lazy"
                           decoding="async"
                         />
+                      )}
+                      <div className="md:flex-1">
+                        <p className="font-['Nunito',sans-serif] italic mb-4 text-gray-700 leading-relaxed">
+                          "{testimonial.quote}"
+                        </p>
+                        <p className="font-['Nunito',sans-serif] font-bold text-[#AB0F25]">
+                          — {testimonial.author}
+                        </p>
                       </div>
-                    )}
-                    <p className="font-['Nunito',sans-serif] italic mb-4 text-gray-700 dark:text-gray-300">
-                      "{testimonial.quote}"
-                    </p>
-                    <p className={`font-['Nunito',sans-serif] font-bold text-[#AB0F25]`}>
-                      — {testimonial.author}
-                    </p>
+                    </div>
                   </TornPaper>
                 ))}
               </div>
