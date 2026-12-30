@@ -33,7 +33,7 @@ export default function AboutPage() {
             />
           </div>
           
-          <div className="flex flex-col lg:flex-row gap-12 items-start lg:items-center mb-8">
+          <div className="flex flex-col lg:flex-row gap-12">
             <div className="lg:w-2/3 space-y-6 lg:order-1">
               <p className="text-base leading-relaxed font-['Nunito',sans-serif]">
                 I'm Cherry, a celebrant who believes in crafting ceremonies that capture real emotion: the love, the tears, the spark of connection that makes your story unique.
@@ -50,10 +50,16 @@ export default function AboutPage() {
               <p className="text-base leading-relaxed font-['Nunito',sans-serif]">
                 And when two close friends asked me to write the ceremony and then dress up for their "Sister Act" themed wedding, it was a privilege to be part of the madness!
               </p>
+              <p className="text-base leading-relaxed font-['Nunito',sans-serif]">
+                Let me incorporate all the things you love into your or your loved ones' service, favourite band lyrics, crazy traditions, colours, music, laughter or reflection.
+              </p>
+              <p className="text-base leading-relaxed font-['Nunito',sans-serif]">
+                No copy & paste, no one-size-fits-all. Moments are to be celebrated in their own unique way, for sorrow, for joy, for a girl, for a boy, and all that's in between.
+              </p>
             </div>
             
             {/* Desktop Image */}
-            <div className="hidden lg:block lg:w-1/3 lg:order-2 self-stretch relative min-h-[28rem]">
+            <div className="hidden lg:block lg:w-1/3 lg:order-2 relative">
               <img 
                 src={cherrySoloImage}
                 alt="Cherry, an independent celebrant based in Birmingham"
@@ -63,15 +69,6 @@ export default function AboutPage() {
                 data-testid="img-cherry-solo"
               />
             </div>
-          </div>
-          
-          <div className="max-w-full space-y-6">
-            <p className="text-base leading-relaxed font-['Nunito',sans-serif]">
-              Let me incorporate all the things you love into your or your loved ones' service, favourite band lyrics, crazy traditions, colours, music, laughter or reflection.
-            </p>
-            <p className="text-base leading-relaxed font-['Nunito',sans-serif]">
-              No copy & paste, no one-size-fits-all. Moments are to be celebrated in their own unique way, for sorrow, for joy, for a girl, for a boy, and all that's in between.
-            </p>
           </div>
         </div>
       </section>
