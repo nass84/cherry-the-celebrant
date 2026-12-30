@@ -1,4 +1,4 @@
-import { GalleryPhoto } from "@/components/GalleryPhoto";
+import { PhotoGallery, type GalleryLayout } from "@/components/PhotoGallery";
 import { Button } from "@/components/ui/button";
 import { TornPaper } from "@/components/TornPaper";
 import { ReactNode } from "react";
@@ -31,7 +31,7 @@ interface ServicePageProps {
   }>;
   heroImage?: string;
   pricing?: PricingInfo[];
-  gallery?: string[];
+  gallery?: GalleryLayout;
 }
 
 export default function ServicePage({
@@ -214,22 +214,13 @@ export default function ServicePage({
       )}
 
       {/* Gallery Section */}
-      {gallery && gallery.length > 0 && (
+      {gallery && (
         <section className="py-16 bg-[#f5f1e8] dark:bg-gray-900">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="font-['Instrument_Serif',serif] text-4xl text-center mb-12 text-black dark:text-white">
               Real Weddings
             </h2>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-              {gallery.map((img, index) => (
-                <GalleryPhoto
-                  key={index}
-                  src={img}
-                  alt={`Wedding photo ${index + 1}`}
-                  data-testid={`img-gallery-${index}`}
-                />
-              ))}
-            </div>
+            <PhotoGallery {...gallery} />
           </div>
         </section>
       )}

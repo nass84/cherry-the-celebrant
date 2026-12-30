@@ -1,22 +1,75 @@
+import type { GalleryLayout } from "@/components/PhotoGallery";
 import ServicePage from "@/components/ServicePage";
 import weddingImageV3 from "@/assets/weddings.webp";
 import couple1 from "@/assets/wedding-jen-ad.webp";
 import couple2 from "@/assets/wedding-becki-jon.webp";
-import galleryPhoto1 from "@/assets/wedding-lgbtq-kiss.webp";
-import galleryPhoto2 from "@/assets/wedding-lgbtq-trio.webp";
-import galleryPhoto3 from "@/assets/wedding-oxford-door.webp";
-import galleryPhoto4 from "@/assets/wedding-oxford-chat.webp";
-import galleryPhoto5 from "@/assets/wedding-sister-act-ceremony.webp";
-import galleryPhoto6 from "@/assets/wedding-sister-act-kiss.webp";
-import galleryPhoto7 from "@/assets/wedding-oxford-smile.webp";
-import galleryPhoto8 from "@/assets/wedding-oxford-fun.webp";
-import galleryPhoto9 from "@/assets/wedding-oxford-intimate.webp";
-import galleryPhoto10 from "@/assets/wedding-oxford-outside.webp";
-import galleryPhoto11 from "@/assets/cherry-solo-black-dress.webp";
-import galleryPhoto12 from "@/assets/wedding-lgbtq-processional.webp";
-import woodlandWeddingPhoto1 from "@/assets/cherry-the-celebrant-woodland-wedding-midlands-ali-horton.webp";
-import woodlandWeddingPhoto2 from "@/assets/cherry-the-celebrant-woodland-wedding-ceremony-ali-horton.webp";
-import woodlandWeddingPhoto3 from "@/assets/cherry-the-celebrant-outdoor-wedding-ali-horton.webp";
+import kissPhoto from "@/assets/wedding-lgbtq-kiss.webp";
+import trioPhoto from "@/assets/wedding-lgbtq-trio.webp";
+import doorPhoto from "@/assets/wedding-oxford-door.webp";
+import chatPhoto from "@/assets/wedding-oxford-chat.webp";
+import sisterActPhoto from "@/assets/wedding-sister-act-ceremony.webp";
+import sisterActKissPhoto from "@/assets/wedding-sister-act-kiss.webp";
+import smilePhoto from "@/assets/wedding-oxford-smile.webp";
+import funPhoto from "@/assets/wedding-oxford-fun.webp";
+import intimatePhoto from "@/assets/wedding-oxford-intimate.webp";
+import outsidePhoto from "@/assets/wedding-oxford-outside.webp";
+import soloPhoto from "@/assets/cherry-solo-black-dress.webp";
+import violinPhoto from "@/assets/wedding-lgbtq-processional.webp";
+import woodlandDressPhoto from "@/assets/cherry-the-celebrant-woodland-wedding-midlands-ali-horton.webp";
+import woodlandAislePhoto from "@/assets/cherry-the-celebrant-woodland-wedding-ceremony-ali-horton.webp";
+import woodlandVowsPhoto from "@/assets/cherry-the-celebrant-outdoor-wedding-ali-horton.webp";
+
+const gallery: GalleryLayout = {
+  favourites: [
+    [
+      [
+        { src: woodlandAislePhoto, alt: "Cherry marrying a couple in the woods in front of their guests", ratio: 3 / 2 },
+      ],
+      [
+        { src: sisterActKissPhoto, alt: "A couple kissing while Cherry cheers in a red and gold hat", ratio: 940 / 788 },
+      ],
+    ],
+    [
+      [
+        { src: funPhoto, alt: "A laughing bride in green with Cherry outside a carved wooden door", ratio: 3 / 2 },
+        { src: trioPhoto, alt: "Cherry in a yellow dress between two brides", ratio: 2 / 3 },
+      ],
+      [
+        { src: violinPhoto, alt: "Two brides holding hands while a violinist plays", ratio: 3 / 2 },
+      ],
+    ],
+  ],
+  more: [
+    [
+      [
+        { src: woodlandDressPhoto, alt: "A bride in a long lace dress and veil in the woods", ratio: 2 / 3 },
+        { src: sisterActPhoto, alt: "Guests watching a wedding ceremony", ratio: 940 / 788 },
+      ],
+      [
+        { src: doorPhoto, alt: "Cherry and a bride in green in a stone doorway", ratio: 2 / 3 },
+        { src: kissPhoto, alt: "Two brides kissing under a thatched roof", ratio: 2 / 3 },
+      ],
+    ],
+    [
+      [
+        { src: smilePhoto, alt: "Cherry smiling at a bride in a green dress", ratio: 3 / 2 },
+        { src: chatPhoto, alt: "Cherry talking with a bride in green", ratio: 2 / 3 },
+      ],
+      [
+        { src: woodlandVowsPhoto, alt: "A couple holding hands during their woodland ceremony", ratio: 3 / 2 },
+      ],
+    ],
+    [
+      [
+        { src: outsidePhoto, alt: "Cherry and a bride in green walking on a lawn", ratio: 2 / 3 },
+        { src: soloPhoto, alt: "Cherry in a black dress and red flower crown", ratio: 2 / 3 },
+      ],
+      [
+        { src: intimatePhoto, alt: "Cherry and a bride in green holding hands", ratio: 3 / 2 },
+      ],
+    ],
+  ],
+};
 
 const testimonials = [
   {
@@ -70,7 +123,7 @@ export default function WeddingsPage() {
         </>
       }
       testimonials={testimonials}
-      gallery={[woodlandWeddingPhoto1, galleryPhoto1, galleryPhoto2, galleryPhoto3, galleryPhoto4, galleryPhoto5, galleryPhoto6, galleryPhoto7, galleryPhoto8, galleryPhoto9, galleryPhoto10, galleryPhoto11, galleryPhoto12, woodlandWeddingPhoto2, woodlandWeddingPhoto3]}
+      gallery={gallery}
       heroImage={weddingImageV3}
       pricing={[
         {
