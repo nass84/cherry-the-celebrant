@@ -1,9 +1,15 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
-import { Heart, Sparkles, Flame, Mic2 } from "lucide-react";
 import cherrySoloImage from "@/assets/cherry-solo-black-dress.webp";
 import dividerDarkImage from "@/assets/divider-dark.webp";
+
+const howIWork = [
+  { title: "Personal", text: "No templates here. Every ceremony is crafted specifically for you." },
+  { title: "Honest", text: "I'll tell you what works and what doesn't. Real talk, no fluff." },
+  { title: "Warm", text: "Ceremonies should feel human, not robotic. I bring heart to every word." },
+  { title: "Professional", text: "Relaxed doesn't mean unprepared. Every detail handled with care." },
+];
 
 export default function AboutPage() {
 
@@ -70,67 +76,22 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-white dark:bg-gray-800">
+      <section className="py-16 pb-20 bg-[#AB0F25]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="font-['Instrument_Serif',serif] text-4xl text-center mb-12 text-black dark:text-white">
+          <h2 className="font-['Instrument_Serif',serif] text-4xl text-center mb-12 text-white">
             How I Work
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <Card className="p-6 text-center bg-[#f5f1e8] dark:bg-gray-700 border-2 border-black dark:border-white">
-              <div className="flex justify-center mb-4">
-                <div className="w-20 h-20 rounded-full bg-[#f5f0e6] border-2 border-gray-600 flex items-center justify-center">
-                  <Heart className="h-10 w-10 text-[#AB0F25] fill-[#AB0F25] stroke-black" strokeWidth={1} />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {howIWork.map(({ title, text }) => (
+              <div key={title} className="torn-note">
+                <div className="torn-note-paper">
+                  <h3 className="font-['Instrument_Serif',serif] text-4xl leading-tight mb-3 text-[#AB0F25]">
+                    {title}
+                  </h3>
+                  <p className="font-['Nunito',sans-serif] text-gray-700 text-balance">{text}</p>
                 </div>
               </div>
-              <h3 className="font-['Instrument_Serif',serif] text-xl mb-3 text-black dark:text-white">
-                Personal
-              </h3>
-              <p className="font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300">
-                No templates here. Every ceremony is crafted specifically for you.
-              </p>
-            </Card>
-
-            <Card className="p-6 text-center bg-[#f5f1e8] dark:bg-gray-700 border-2 border-black dark:border-white">
-              <div className="flex justify-center mb-4">
-                <div className="w-20 h-20 rounded-full bg-[#f5f0e6] border-2 border-gray-600 flex items-center justify-center">
-                  <Sparkles className="h-10 w-10 text-[#AB0F25] fill-[#AB0F25] stroke-black" strokeWidth={1} />
-                </div>
-              </div>
-              <h3 className="font-['Instrument_Serif',serif] text-xl mb-3 text-black dark:text-white">
-                Honest
-              </h3>
-              <p className="font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300">
-                I'll tell you what works and what doesn't. Real talk, no fluff.
-              </p>
-            </Card>
-
-            <Card className="p-6 text-center bg-[#f5f1e8] dark:bg-gray-700 border-2 border-black dark:border-white">
-              <div className="flex justify-center mb-4">
-                <div className="w-20 h-20 rounded-full bg-[#f5f0e6] border-2 border-gray-600 flex items-center justify-center">
-                  <Flame className="h-10 w-10 text-[#AB0F25] fill-[#AB0F25] stroke-black" strokeWidth={1} />
-                </div>
-              </div>
-              <h3 className="font-['Instrument_Serif',serif] text-xl mb-3 text-black dark:text-white">
-                Warm
-              </h3>
-              <p className="font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300">
-                Ceremonies should feel human, not robotic. I bring heart to every word.
-              </p>
-            </Card>
-
-            <Card className="p-6 text-center bg-[#f5f1e8] dark:bg-gray-700 border-2 border-black dark:border-white">
-              <div className="flex justify-center mb-4">
-                <div className="w-20 h-20 rounded-full bg-[#f5f0e6] border-2 border-gray-600 flex items-center justify-center">
-                  <Mic2 className="h-10 w-10 text-[#AB0F25] fill-[#AB0F25] stroke-black" strokeWidth={1} />
-                </div>
-              </div>
-              <h3 className="font-['Instrument_Serif',serif] text-xl mb-3 text-black dark:text-white">
-                Professional
-              </h3>
-              <p className="font-['Nunito',sans-serif] text-gray-700 dark:text-gray-300">
-                Relaxed doesn't mean unprepared. Every detail handled with care.
-              </p>
-            </Card>
+            ))}
           </div>
         </div>
       </section>
