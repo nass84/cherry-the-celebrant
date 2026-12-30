@@ -1,5 +1,5 @@
 import { TornPaper } from "@/components/TornPaper";
-import dividerImage from "@/assets/divider-light.webp";
+import dividerImage from "@/assets/divider-dark.webp";
 import { useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -41,25 +41,25 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#f5f1e8] dark:bg-gray-900 text-black dark:text-white">
-      <section className="py-20">
+    <div className="min-h-screen bg-black text-white">
+      <section className="py-20 bg-black">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10">
-            <h1 className="font-['MonteCarlo',cursive] text-5xl lg:text-6xl text-[#AB0F25] mb-6">
+            <h1 className="font-['MonteCarlo',cursive] text-5xl lg:text-6xl text-[#e23b4d] mb-6">
               Free Consultation
             </h1>
-            <div className="font-['Nunito',sans-serif] text-base text-gray-700 space-y-4">
+            <div className="font-['Nunito',sans-serif] text-base space-y-4">
               <p className="text-balance">
                 First chat is on me. No pressure, no obligation, just a conversation about what you're planning.
               </p>
               <p className="text-balance">
-                Fill in the form below and I'll get back to you within 24 hours. Or email me directly at <a href="mailto:cherrythecelebrant@gmail.com" className="text-[#e23b4d] hover:underline" data-testid="link-contact-email">cherrythecelebrant@gmail.com</a>
+                Fill in the form below and I'll get back to you within 24 hours. Or email me directly at <a href="mailto:cherrythecelebrant@gmail.com" className="text-[#EC75BC] underline underline-offset-4 hover:text-white" data-testid="link-contact-email">cherrythecelebrant@gmail.com</a>
               </p>
             </div>
-            <img src={dividerImage} alt="" className="w-full max-w-xs mx-auto mt-8 opacity-60" />
+            <img src={dividerImage} alt="" className="w-full max-w-xs mx-auto mt-8" />
           </div>
 
-          <TornPaper className="p-8">
+          <TornPaper className="p-8 text-black">
             <form onSubmit={onSubmit} className="space-y-6">
               <div>
                 <Label htmlFor="name" className="font-['Nunito',sans-serif] font-bold">Your Name *</Label>
